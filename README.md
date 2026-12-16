@@ -3,7 +3,7 @@
 Zestawienie darmowych, otwartych narzędzi online, ściągawek gramatycznych, poradników wymowy oraz materiałów do czytania w kontekście (metoda *Comprehensible Input i+1*) dla osób uczących się samodzielnie po polsku.
 
 Repozytorium utrzymywane przez redakcję [Czytando](https://czytando.pl/) — polskiej aplikacji webowej (PWA) do nauki 8 języków od zera (A0–C2). Wszystkie linkowane poniżej narzędzia, ściągawki gramatyczne i materiały startowe są dostępne **bez rejestracji (0 zł)**.
-
+https://czytando-pl.github.io/
 ---
 
 ## Darmowe narzędzia online (14 aktywnych, bez logowania)
